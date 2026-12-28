@@ -2,11 +2,21 @@
 
 The Spectrum game Batman The Caped Crusader, by Special FX for Ocean, on the ZX Spectrum Next, in 256 colours, with hardware sprites and a new picture on every frame. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
-<img src="docs/screenshots/cave.png" width="256" height="192" alt="Batman in the cave, over the faint panel of the room before"> <img src="docs/screenshots/town.png" width="256" height="192" alt="A fight in the town at night"> <img src="docs/screenshots/fair.png" width="256" height="192" alt="Batman and a clown at the fair">
+<img src="docs/screenshots/cave.png" width="256" height="192" alt="Batman in the cave, over the faint panel of the room before"> <img src="docs/screenshots/town.png" width="256" height="192" alt="A fight in the town at night"> <img src="docs/screenshots/fair.png" width="256" height="192" alt="Batman and two clowns at the fair">
 
 The game reads the rooms, the shapes of the pictures, the texts, the tune and the sounds from the original disk, `Batman The Caped Crusader.dsk`. It downloads the file when it is not on the card and the Next has WiFi. Without WiFi, put the file beside the program.
 
 Both parts of the disk are here, "A Bird in the Hand" and "A Fete Worse than Death!", with the same rooms, foes, things and puzzles, at the original's speed.
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Batman Caped Crusader Enhancer](https://spun.nextbestnetwork.com/catalogue/0wyorx). On a Next with SPUN:
+
+```
+.spun get 0wyorx
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/0wyorx/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/batman_the_caped_crusader](https://www.stalepixels.com/dev/spooge/batman_the_caped_crusader/).
 
 ## Play
 
