@@ -1,0 +1,7 @@
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+view.c
+moves.c
+text.c
+screens.c
+frames.c
+blit.asm

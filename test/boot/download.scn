@@ -1,0 +1,8 @@
+# The start without the disk on the card: the program downloads it from the server in game.cfg.
+# At real speed. BATMAN_GAME is the full path of this project.
+put $BATMAN_GAME/build/release/BatmanTheCapedCrusader.nex /batman/batman.nex
+autostart .cd "/batman"
+autostart .nexload batman.nex
+snap 12 20 30
+seconds 32
+timeout 100
